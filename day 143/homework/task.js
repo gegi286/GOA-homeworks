@@ -23,7 +23,7 @@ do {
 } while (k <= 20)
 
 // task4
-let n = Number(prompt("Enter number:"))
+let n = Number(prompt("Enter number: "))
 let sum = 0
 let m = 1
 
@@ -59,7 +59,7 @@ let secretNumber = 7
 let guess
 
 do {
-    guess = Number(prompt("Guess number:"))
+    guess = Number(prompt("Guess number: "))
 } while (guess !== secretNumber)
 
 console.log("You Win!")
@@ -74,11 +74,11 @@ do {
 console.log("Valid Number!")
 
 // task9
-let count = 0
+let count = 1
 let val
 
 do {
-    val = Number(prompt("Enter number:"))
+    val = Number(prompt("Enter number: "))
     if (val !== 0) {
         count = count + 1
     }
@@ -153,7 +153,7 @@ for (let b = 1; b <= 30; b = b + 1) {
 // task15
 let numbers15 = [4, 8, 12, 15, 20, 25, 30]
 
-for (let c = 0; c < numbers15.length; c = c + 1) {
+for (let c = 0; c < numbers15.length; c++) {
     if (numbers15[c] === 15) {
         console.log("Found!")
         break
